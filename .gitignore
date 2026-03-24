@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large files
+*.csv
+*.gz
+
+# OS files
+.DS_Store
+Thumbs.db
